@@ -54,8 +54,8 @@ cv:
       - company: Institute of Atmospheric Physics, Chinese Academy of Sciences
         position: Earth Scientist
         location: Beijing, China
-        start_date: 2026
-        end_date: Present
+        start_date: 2026-07
+        end_date: present
         summary: Leading the development and application of three-dimensional kilometer-scale land surface models.
         highlights:
           - "Unstructured Voronoi mesh frameworks for large-scale hydrologic and land surface modeling."

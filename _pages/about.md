@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an **Earth Scientist** at the [Institute of Atmospheric Physics (IAP), Chinese Academy of Sciences (CAS)](http://english.iap.cas.cn/) in Beijing, China. Prior to joining CAS in 2026, I worked as an Earth Scientist and Postdoctoral Research Associate at the Pacific Northwest National Laboratory (PNNL). I received my Ph.D. in Earth, Atmospheric, and Planetary Sciences from Purdue University.
+I am an **Earth Scientist** at the [Institute of Atmospheric Physics (IAP), Chinese Academy of Sciences (CAS)](http://english.iap.cas.cn/) in Beijing, China. Prior to joining CAS in July 2026, I worked as an Earth Scientist and Postdoctoral Research Associate at the Pacific Northwest National Laboratory (PNNL). I received my Ph.D. in Earth, Atmospheric, and Planetary Sciences from Purdue University.
 
 The overarching goal of my research is to establish flexible, operational, and scalable modeling frameworks to investigate and predict global water, carbon, and energy cycle dynamics under changing climates and extreme events.
 
